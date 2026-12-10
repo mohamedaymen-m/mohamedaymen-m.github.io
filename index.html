@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Aymen Mirouh | Stagiaire Data Scientist / Machine Learning Engineer</title>
+  <meta name="description" content="Étudiant ingénieur CESI en dernière année, à la recherche d'un stage de fin d'études de 6 mois dès février 2027 en Data Science / Machine Learning.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#accueil">M. A. Mirouh</a>
+  <nav>
+    <a href="#apropos">À propos</a>
+    <a href="#projets">Projets</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="accueil" class="hero">
+    <p class="kicker">Étudiant ingénieur, CESI Nanterre</p>
+    <h1>Mohamed Aymen Mirouh</h1>
+    <p class="lead">Stagiaire Data Scientist / Machine Learning Engineer.<br>
+      Stage de fin d'études de 6 mois dès février 2027.</p>
+    <p class="actions">
+      <a class="btn primary" href="#projets">Voir mes projets</a>
+      <a class="btn" href="CV_Mohamed_Aymen_Mirouh.pdf">Télécharger mon CV</a>
+    </p>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+    <!-- À REMPLACER par ta vraie bio (2-3 phrases) -->
+    <p>Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec PyTorch, évaluation et analyse des résultats.</p>
+    <p>Je recherche un stage de fin d'études de 6 mois à partir de février 2027, en Île-de-France.</p>
+    <ul class="facts">
+      <li><strong>Formation</strong> CESI Nanterre, ingénieur informatique (BAC+4 en cours)</li>
+      <li><strong>Localisation</strong> Courbevoie (92), Île-de-France</li>
+      <li><strong>Disponibilité</strong> Février – juillet 2027</li>
+    </ul>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+
+    <article class="card">
+      <h3>Leyenda : classification photo / non-photo</h3>
+      <p class="tag">Projet CESI · client fictif TouNum · CNN, TensorFlow/Keras</p>
+      <p>Pipeline complet de classification binaire d'images : audit et nettoyage du jeu de données, découpage stratifié 70/15/15, prétraitement, puis réseau convolutif construit par itérations successives (v0 à v4) avec ablation et test de robustesse.</p>
+      <ul class="metrics">
+        <li><strong>40 209</strong> images retenues sur 41 399</li>
+        <li><strong>95,6 %</strong> d'accuracy sur le jeu de test</li>
+        <li><strong>0,989</strong> ROC-AUC (seuil 0,85)</li>
+        <li><strong>91,2 %</strong> de F1 sur la classe photo</li>
+      </ul>
+      <p class="note">Point d'attention méthodologique : les métadonnées seules permettaient déjà 97,9 % d'accuracy avec une forêt aléatoire. Je les ai donc exclues pour éviter une fuite d'information.</p>
+      <p class="links"><!-- ajoute le lien du dépôt quand il existe --><a href="#">Code (bientôt)</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Prédiction du championnat de F1</h3>
+      <p class="tag">Projet personnel · Python, XGBoost, FastF1</p>
+      <p>Pipeline de prédiction du classement du championnat à partir des données de course FastF1, avec un modèle XGBoost.</p>
+      <!-- À COMPLÉTER : variables utilisées, méthode de validation, résultat chiffré réel -->
+      <p class="links"><a href="#">Code (bientôt)</a> · <a href="#">Démo (bientôt)</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Notificateur de téléchargements Steam</h3>
+      <p class="tag">Projet personnel · Python, PowerShell, bot Telegram</p>
+      <p>Bot Telegram et script PowerShell qui m'envoient une notification lorsqu'un téléchargement Steam est terminé.</p>
+      <p class="links"><a href="#">Code (bientôt)</a></p>
+    </article>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <!-- Ne garde que ce que tu peux défendre en entretien -->
+    <div class="grid">
+      <div>
+        <h3>Machine learning</h3>
+        <p>PyTorch, TensorFlow / Keras, scikit-learn, XGBoost, réseaux convolutifs, évaluation (précision, rappel, F1, ROC-AUC)</p>
+      </div>
+      <div>
+        <h3>Données</h3>
+        <p>Python, pandas, NumPy, audit et nettoyage de données, Power BI (découverte)</p>
+      </div>
+      <div>
+        <h3>Outils</h3>
+        <p>Git, GitHub, Jupyter, VS Code</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <!-- À REMPLACER : ton email et ton URL LinkedIn -->
+    <ul class="contact">
+      <li>Email : <a href="mailto:ton.email@exemple.com">ton.email@exemple.com</a></li>
+      <li>LinkedIn : <a href="https://www.linkedin.com/in/TON-PROFIL">linkedin.com/in/TON-PROFIL</a></li>
+      <li>GitHub : <a href="https://github.com/mohamedaymen-m">github.com/mohamedaymen-m</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Mohamed Aymen Mirouh</p>
+</footer>
+
+</body>
+</html>
