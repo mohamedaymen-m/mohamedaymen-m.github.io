@@ -15,11 +15,12 @@
 <header class="top">
   <a class="brand" href="#accueil">M. A. Mirouh</a>
   <nav>
-    <a href="#apropos">À propos</a>
-    <a href="#parcours">Parcours</a>
-    <a href="#projets">Projets</a>
-    <a href="#competences">Compétences</a>
+    <a href="#apropos" data-en="About">À propos</a>
+    <a href="#parcours" data-en="Background">Parcours</a>
+    <a href="#projets" data-en="Projects">Projets</a>
+    <a href="#competences" data-en="Skills">Compétences</a>
     <a href="#contact">Contact</a>
+    <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
     <button id="theme" type="button" aria-label="Changer de thème"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
 </header>
@@ -30,113 +31,113 @@
   <div class="grid-bg"></div>
 
   <div class="hero">
-    <p class="kicker">Étudiant ingénieur · CESI Nanterre</p>
+    <p class="kicker" data-en="Engineering student · CESI Nanterre">Étudiant ingénieur · CESI Nanterre</p>
     <h1>Mohamed Aymen <span>Mirouh</span></h1>
-    <p class="lead">Stagiaire Data Scientist / Machine Learning Engineer. Stage de fin d'études de 6 mois dès février 2027, en Île-de-France.</p>
+    <p class="lead" data-en="Data Scientist / Machine Learning Engineer intern. 6-month final-year internship starting February 2027, in Île-de-France.">Stagiaire Data Scientist / Machine Learning Engineer. Stage de fin d'études de 6 mois dès février 2027, en Île-de-France.</p>
     <p>
-      <a class="btn primary" href="#projets">Voir mes projets</a>
-      <a class="btn" href="CV_Mohamed_Aymen_MIROUH.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+      <a class="btn primary" href="#projets" data-en="View my projects">Voir mes projets</a>
+      <a class="btn" id="cv-btn" href="CV_Mohamed_Aymen_MIROUH.pdf" target="_blank" rel="noopener" data-en="Download my CV">Télécharger mon CV</a>
     </p>
   </div>
 
   <div class="stats">
-    <div class="stat"><strong><span class="count" data-to="95.6" data-dec="1">95,6</span> %</strong><span>d'accuracy sur le test · Leyenda</span></div>
+    <div class="stat"><strong><span class="count" data-to="95.6" data-dec="1">95,6</span><span data-en="%"> %</span></strong><span data-en="test accuracy · Leyenda">d'accuracy sur le test · Leyenda</span></div>
     <div class="stat"><strong><span class="count" data-to="0.989" data-dec="3">0,989</span></strong><span>ROC-AUC · Leyenda</span></div>
-    <div class="stat"><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span>place d'erreur moyenne · F1 2025</span></div>
-    <div class="stat"><strong><span class="count" data-to="41399" data-dec="0">41 399</span></strong><span>images auditées et nettoyées</span></div>
+    <div class="stat"><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span data-en="mean position error · F1 2025">place d'erreur moyenne · F1 2025</span></div>
+    <div class="stat"><strong><span class="count" data-to="41399" data-dec="0">41 399</span></strong><span data-en="images audited and cleaned">images auditées et nettoyées</span></div>
   </div>
 </div>
 
 <main>
 
   <section id="apropos" class="reveal">
-    <h2>À propos</h2>
-    <p>Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec TensorFlow/Keras, scikit-learn et XGBoost, évaluation et analyse des résultats.</p>
-    <p>Je recherche un stage de fin d'études de 6 mois à partir de février 2027, en Île-de-France.</p>
+    <h2 data-en="About">À propos</h2>
+    <p data-en="I am a final-year computer engineering student (FISE program) at CESI Nanterre, degree expected in July 2027, specializing in artificial intelligence. I build end-to-end machine learning projects: data preparation, modeling with TensorFlow/Keras, scikit-learn and XGBoost, evaluation and analysis of results.">Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec TensorFlow/Keras, scikit-learn et XGBoost, évaluation et analyse des résultats.</p>
+    <p data-en="I am looking for a 6-month final-year internship starting February 2027, in the Île-de-France region.">Je recherche un stage de fin d'études de 6 mois à partir de février 2027, en Île-de-France.</p>
     <ul class="facts">
-      <li><strong>Formation</strong>CESI Nanterre, ingénieur informatique, majeure IA</li>
-      <li><strong>Localisation</strong>Courbevoie (92), Île-de-France</li>
-      <li><strong>Disponibilité</strong>Février – juillet 2027</li>
+      <li data-en="<strong>Education</strong>CESI Nanterre, computer engineering, AI major"><strong>Formation</strong>CESI Nanterre, ingénieur informatique, majeure IA</li>
+      <li data-en="<strong>Location</strong>Courbevoie (92), Île-de-France"><strong>Localisation</strong>Courbevoie (92), Île-de-France</li>
+      <li data-en="<strong>Availability</strong>February – July 2027"><strong>Disponibilité</strong>Février – juillet 2027</li>
     </ul>
   </section>
 
   <section id="parcours" class="reveal">
-    <h2>Parcours</h2>
+    <h2 data-en="Background">Parcours</h2>
     <ul class="timeline">
       <li class="edu">
-        <p class="when">sept. 2024 – juil. 2027</p>
-        <p class="what">CESI Nanterre · diplôme d'ingénieur en informatique, majeure IA</p>
-        <p class="desc">Dernière année en cours, spécialisation intelligence artificielle.</p>
+        <p class="when" data-en="Sept. 2024 – July 2027">sept. 2024 – juil. 2027</p>
+        <p class="what" data-en="CESI Nanterre · engineering degree in computer science, AI major">CESI Nanterre · diplôme d'ingénieur en informatique, majeure IA</p>
+        <p class="desc" data-en="Final year in progress, specializing in artificial intelligence.">Dernière année en cours, spécialisation intelligence artificielle.</p>
       </li>
       <li>
-        <p class="when">oct. 2025 – janv. 2026</p>
-        <p class="what">Stagiaire ERP et intégration de données · Tekkolab</p>
-        <p class="desc">Consolidation de 3 bases clients, tableau de bord de 13 indicateurs sur 413 commandes, 3 automatisations Odoo Studio.</p>
+        <p class="when" data-en="Oct. 2025 – Jan. 2026">oct. 2025 – janv. 2026</p>
+        <p class="what" data-en="ERP and data integration intern · Tekkolab">Stagiaire ERP et intégration de données · Tekkolab</p>
+        <p class="desc" data-en="Consolidated 3 customer databases, built a 13-indicator dashboard tracking 413 orders, and created 3 Odoo Studio automations.">Consolidation de 3 bases clients, tableau de bord de 13 indicateurs sur 413 commandes, 3 automatisations Odoo Studio.</p>
       </li>
       <li>
-        <p class="when">janv. 2025 – avr. 2025</p>
-        <p class="what">Stagiaire développement mobile · Algérie Télécom</p>
-        <p class="desc">API REST Node.js/PostgreSQL, 2 applications Flutter et un tableau de bord web livrés en 10 semaines.</p>
+        <p class="when" data-en="Jan. 2025 – Apr. 2025">janv. 2025 – avr. 2025</p>
+        <p class="what" data-en="Mobile development intern · Algérie Télécom">Stagiaire développement mobile · Algérie Télécom</p>
+        <p class="desc" data-en="Node.js/PostgreSQL REST API, 2 Flutter apps and a web dashboard delivered in 10 weeks.">API REST Node.js/PostgreSQL, 2 applications Flutter et un tableau de bord web livrés en 10 semaines.</p>
       </li>
       <li>
-        <p class="when">avr. 2024 – juil. 2024</p>
-        <p class="what">Stagiaire développement web · Algérie Télécom</p>
-        <p class="desc">Application web d'automatisation des achats et importations (PHP, MySQL).</p>
+        <p class="when" data-en="Apr. 2024 – July 2024">avr. 2024 – juil. 2024</p>
+        <p class="what" data-en="Web development intern · Algérie Télécom">Stagiaire développement web · Algérie Télécom</p>
+        <p class="desc" data-en="Web application automating purchasing and imports (PHP, MySQL).">Application web d'automatisation des achats et importations (PHP, MySQL).</p>
       </li>
       <li class="edu">
-        <p class="when">sept. 2022 – juil. 2024</p>
-        <p class="what">CESI Exia · cycle préparatoire en informatique, Alger</p>
-        <p class="desc">Bases de l'informatique et du développement.</p>
+        <p class="when" data-en="Sept. 2022 – July 2024">sept. 2022 – juil. 2024</p>
+        <p class="what" data-en="CESI Exia · preparatory cycle in computer science, Algiers">CESI Exia · cycle préparatoire en informatique, Alger</p>
+        <p class="desc" data-en="Foundations of computer science and software development.">Bases de l'informatique et du développement.</p>
       </li>
     </ul>
   </section>
 
   <section id="projets">
-    <h2>Projets</h2>
+    <h2 data-en="Projects">Projets</h2>
 
     <article class="card reveal">
-      <h3>Leyenda : classification photo / non-photo</h3>
-      <p class="tag">Projet CESI · client fictif TouNum · CNN, TensorFlow/Keras</p>
-      <p>Pipeline complet de classification binaire d'images : audit et nettoyage du jeu de données, découpage stratifié 70/15/15, prétraitement, puis réseau convolutif construit par itérations successives, avec ablation et test de robustesse. Le modèle a ensuite été étendu à 5 catégories (F1 macro de 90,3 %).</p>
+      <h3 data-en="Leyenda: photo / non-photo classification">Leyenda : classification photo / non-photo</h3>
+      <p class="tag" data-en="CESI project · fictional client TouNum · CNN, TensorFlow/Keras">Projet CESI · client fictif TouNum · CNN, TensorFlow/Keras</p>
+      <p data-en="Complete binary image classification pipeline: dataset audit and cleaning, stratified 70/15/15 split, preprocessing, then a convolutional network built through successive iterations, with ablation and robustness testing. The model was then extended to 5 categories (90.3% macro F1).">Pipeline complet de classification binaire d'images : audit et nettoyage du jeu de données, découpage stratifié 70/15/15, prétraitement, puis réseau convolutif construit par itérations successives, avec ablation et test de robustesse. Le modèle a ensuite été étendu à 5 catégories (F1 macro de 90,3 %).</p>
 
       <ul class="metrics">
-        <li><strong><span class="count" data-to="40209" data-dec="0">40 209</span></strong>images retenues sur 41 399</li>
-        <li><strong><span class="count" data-to="90.4" data-dec="1">90,4</span> %</strong>précision (classe photo)</li>
-        <li><strong><span class="count" data-to="92.0" data-dec="1">92,0</span> %</strong>rappel (classe photo)</li>
-        <li><strong><span class="count" data-to="91.2" data-dec="1">91,2</span> %</strong>F1 (classe photo)</li>
+        <li><strong><span class="count" data-to="40209" data-dec="0">40 209</span></strong><span data-en="images kept out of 41,399">images retenues sur 41 399</span></li>
+        <li><strong><span class="count" data-to="90.4" data-dec="1">90,4</span><span data-en="%"> %</span></strong><span data-en="precision (photo class)">précision (classe photo)</span></li>
+        <li><strong><span class="count" data-to="92.0" data-dec="1">92,0</span><span data-en="%"> %</span></strong><span data-en="recall (photo class)">rappel (classe photo)</span></li>
+        <li><strong><span class="count" data-to="91.2" data-dec="1">91,2</span><span data-en="%"> %</span></strong><span data-en="F1 (photo class)">F1 (classe photo)</span></li>
       </ul>
 
       <div class="chart">
-        <p class="chart-title">Progression de l'accuracy de validation, version après version</p>
-        <div class="bar-row"><span class="lab">v0 · réseau dense</span><div class="track"><div class="fill" style="--w:78.6%"></div></div><span class="val">78,6 %</span></div>
-        <div class="bar-row"><span class="lab">v1 · CNN simple</span><div class="track"><div class="fill" style="--w:89.5%"></div></div><span class="val">89,5 %</span></div>
-        <div class="bar-row"><span class="lab">v2 · CNN + BN + GAP</span><div class="track"><div class="fill" style="--w:89.8%"></div></div><span class="val">89,8 %</span></div>
-        <div class="bar-row"><span class="lab">v3 · régularisé</span><div class="track"><div class="fill" style="--w:88.2%"></div></div><span class="val">88,2 %</span></div>
-        <div class="bar-row"><span class="lab">v4b · final</span><div class="track"><div class="fill final" style="--w:92.6%"></div></div><span class="val">92,6 %</span></div>
-        <p class="foot">Seuil 0,5. v0 à v3 entraînées sur 12 000 images, v4b sur 28 145. Un écart de moins de 2 points reste dans le bruit d'entraînement. Le modèle final atteint 95,6 % sur le test avec un seuil de 0,85.</p>
+        <p class="chart-title" data-en="Validation accuracy progression, version by version">Progression de l'accuracy de validation, version après version</p>
+        <div class="bar-row"><span class="lab" data-en="v0 · dense network">v0 · réseau dense</span><div class="track"><div class="fill" style="--w:78.6%"></div></div><span class="val" data-en="78.6%">78,6 %</span></div>
+        <div class="bar-row"><span class="lab" data-en="v1 · simple CNN">v1 · CNN simple</span><div class="track"><div class="fill" style="--w:89.5%"></div></div><span class="val" data-en="89.5%">89,5 %</span></div>
+        <div class="bar-row"><span class="lab" data-en="v2 · CNN + BN + GAP">v2 · CNN + BN + GAP</span><div class="track"><div class="fill" style="--w:89.8%"></div></div><span class="val" data-en="89.8%">89,8 %</span></div>
+        <div class="bar-row"><span class="lab" data-en="v3 · regularized">v3 · régularisé</span><div class="track"><div class="fill" style="--w:88.2%"></div></div><span class="val" data-en="88.2%">88,2 %</span></div>
+        <div class="bar-row"><span class="lab" data-en="v4b · final">v4b · final</span><div class="track"><div class="fill final" style="--w:92.6%"></div></div><span class="val" data-en="92.6%">92,6 %</span></div>
+        <p class="foot" data-en="Threshold 0.5. v0 to v3 trained on 12,000 images, v4b on 28,145. A gap under 2 points stays within training noise. The final model reaches 95.6% on the test set with a 0.85 threshold.">Seuil 0,5. v0 à v3 entraînées sur 12 000 images, v4b sur 28 145. Un écart de moins de 2 points reste dans le bruit d'entraînement. Le modèle final atteint 95,6 % sur le test avec un seuil de 0,85.</p>
       </div>
 
-      <p class="note">Point d'attention méthodologique : les métadonnées seules permettaient déjà 97,9 % d'accuracy avec une forêt aléatoire. Je les ai donc exclues du modèle, pour éviter une fuite d'information.</p>
-      <p class="links"><a href="#">Code (bientôt)</a></p>
+      <p class="note" data-en="Methodological note: metadata alone already gave 97.9% accuracy with a random forest. I therefore excluded it from the model to avoid information leakage.">Point d'attention méthodologique : les métadonnées seules permettaient déjà 97,9 % d'accuracy avec une forêt aléatoire. Je les ai donc exclues du modèle, pour éviter une fuite d'information.</p>
+      <p class="links"><a href="#" data-en="Code (coming soon)">Code (bientôt)</a></p>
     </article>
 
     <article class="card reveal">
-      <h3>Prédiction du championnat de Formule 1</h3>
-      <p class="tag">Projet personnel · Python, XGBoost, FastF1, SHAP</p>
-      <p>Modèle XGBoost entraîné sur 3 378 résultats de course (2018-2023), validé sur 2024, puis testé sur la saison 2025. Les variables (notes ELO, fenêtres glissantes) sont construites sans fuite temporelle et vérifiées avec SHAP.</p>
+      <h3 data-en="Formula 1 championship prediction">Prédiction du championnat de Formule 1</h3>
+      <p class="tag" data-en="Personal project · Python, XGBoost, FastF1, SHAP">Projet personnel · Python, XGBoost, FastF1, SHAP</p>
+      <p data-en="XGBoost model trained on 3,378 race results (2018-2023), validated on 2024, then tested on the 2025 season. Features (ELO ratings, rolling windows) are built without temporal leakage and checked with SHAP.">Modèle XGBoost entraîné sur 3 378 résultats de course (2018-2023), validé sur 2024, puis testé sur la saison 2025. Les variables (notes ELO, fenêtres glissantes) sont construites sans fuite temporelle et vérifiées avec SHAP.</p>
       <ul class="metrics">
-        <li><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong>place d'erreur moyenne sur 2025</li>
-        <li><strong>Champion</strong>identifié sur la saison 2025</li>
-        <li><strong><span class="count" data-to="3378" data-dec="0">3 378</span></strong>résultats de course</li>
-        <li><strong><span class="count" data-to="2000" data-dec="0">2 000</span></strong>tirages Monte Carlo (titre 2026)</li>
+        <li><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span data-en="mean position error on 2025">place d'erreur moyenne sur 2025</span></li>
+        <li><strong>Champion</strong><span data-en="identified on the 2025 season">identifié sur la saison 2025</span></li>
+        <li><strong><span class="count" data-to="3378" data-dec="0">3 378</span></strong><span data-en="race results">résultats de course</span></li>
+        <li><strong><span class="count" data-to="2000" data-dec="0">2 000</span></strong><span data-en="Monte Carlo simulations (2026 title)">tirages Monte Carlo (titre 2026)</span></li>
       </ul>
-      <p class="links"><a href="#">Code (bientôt)</a> · <a href="#">Démo (bientôt)</a></p>
+      <p class="links"><a href="#" data-en="Code (coming soon)">Code (bientôt)</a> · <a href="#" data-en="Demo (coming soon)">Démo (bientôt)</a></p>
     </article>
 
     <article class="card reveal">
-      <h3>Prédiction du risque de diabète et IA explicable</h3>
-      <p class="tag">Projet académique · Python, Keras, scikit-learn, SHAP/LIME, Flask</p>
-      <p>Comparaison de 4 modèles sur le jeu BRFSS 2015 (229 474 individus, 21 variables), avec un MLP 64-32-16 retenu. Les prédictions sont expliquées avec SHAP et LIME, l'équité est auditée selon le sexe, et le modèle est déployé dans une application web Flask.</p>
+      <h3 data-en="Diabetes risk prediction and explainable AI">Prédiction du risque de diabète et IA explicable</h3>
+      <p class="tag" data-en="Academic project · Python, Keras, scikit-learn, SHAP/LIME, Flask">Projet académique · Python, Keras, scikit-learn, SHAP/LIME, Flask</p>
+      <p data-en="Comparison of 4 models on the BRFSS 2015 dataset (229,474 individuals, 21 variables), with a 64-32-16 MLP selected. Predictions are explained with SHAP and LIME, fairness is audited by sex, and the model is deployed in a Flask web application.">Comparaison de 4 modèles sur le jeu BRFSS 2015 (229 474 individus, 21 variables), avec un MLP 64-32-16 retenu. Les prédictions sont expliquées avec SHAP et LIME, l'équité est auditée selon le sexe, et le modèle est déployé dans une application web Flask.</p>
       <div class="rings">
         <div class="ring" style="--p:0.82">
           <svg viewBox="0 0 110 110" aria-hidden="true"><circle class="bg" cx="55" cy="55" r="46"></circle><circle class="fg" cx="55" cy="55" r="46"></circle></svg>
@@ -145,39 +146,39 @@
         </div>
         <div class="ring" style="--p:0.6">
           <svg viewBox="0 0 110 110" aria-hidden="true"><circle class="bg" cx="55" cy="55" r="46"></circle><circle class="fg" cx="55" cy="55" r="46"></circle></svg>
-          <div class="num"><span class="count" data-to="60" data-dec="0">60</span> %</div>
-          <div class="cap">Rappel</div>
+          <div class="num"><span class="count" data-to="60" data-dec="0">60</span><span data-en="%"> %</span></div>
+          <div class="cap" data-en="Recall">Rappel</div>
         </div>
       </div>
-      <p class="links"><a href="#">Code (bientôt)</a></p>
+      <p class="links"><a href="#" data-en="Code (coming soon)">Code (bientôt)</a></p>
     </article>
 
     <article class="card reveal">
-      <h3>Notificateur de téléchargements Steam</h3>
-      <p class="tag">Projet personnel · Python, PowerShell, bot Telegram</p>
-      <p>Bot Telegram et script PowerShell qui m'envoient une notification lorsqu'un téléchargement Steam est terminé.</p>
-      <p class="links"><a href="#">Code (bientôt)</a></p>
+      <h3 data-en="Steam download notifier">Notificateur de téléchargements Steam</h3>
+      <p class="tag" data-en="Personal project · Python, PowerShell, Telegram bot">Projet personnel · Python, PowerShell, bot Telegram</p>
+      <p data-en="Telegram bot and PowerShell script that notify me when a Steam download is finished.">Bot Telegram et script PowerShell qui m'envoient une notification lorsqu'un téléchargement Steam est terminé.</p>
+      <p class="links"><a href="#" data-en="Code (coming soon)">Code (bientôt)</a></p>
     </article>
   </section>
 
   <section id="competences" class="reveal">
-    <h2>Compétences</h2>
+    <h2 data-en="Skills">Compétences</h2>
     <div class="skills">
       <div>
-        <h3>Langages</h3>
+        <h3 data-en="Programming languages">Langages</h3>
         <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">Dart</span></div>
       </div>
       <div>
-        <h3>Data et machine learning</h3>
+        <h3 data-en="Data and machine learning">Data et machine learning</h3>
         <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span><span class="chip">TensorFlow/Keras</span><span class="chip">XGBoost</span><span class="chip">SHAP/LIME</span></div>
       </div>
       <div>
-        <h3>Back-end, web et bases de données</h3>
+        <h3 data-en="Back-end, web and databases">Back-end, web et bases de données</h3>
         <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">API REST</span><span class="chip">Flask</span><span class="chip">Flutter</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div>
       </div>
       <div>
-        <h3>Outils et plateformes</h3>
-        <div class="chips"><span class="chip">Git</span><span class="chip">Firebase</span><span class="chip">Odoo Studio</span><span class="chip">Power BI (notions)</span><span class="chip">NLP / LLM (notions)</span></div>
+        <h3 data-en="Tools and platforms">Outils et plateformes</h3>
+        <div class="chips"><span class="chip">Git</span><span class="chip">Firebase</span><span class="chip">Odoo Studio</span><span class="chip" data-en="Power BI (basic)">Power BI (notions)</span><span class="chip" data-en="NLP / LLM (basic)">NLP / LLM (notions)</span></div>
       </div>
     </div>
   </section>
@@ -185,9 +186,9 @@
   <section id="contact" class="reveal">
     <h2>Contact</h2>
     <ul class="contact">
-      <li>Email : <a href="mailto:aymen.mirouh@gmail.com">aymen.mirouh@gmail.com</a></li>
-      <li>LinkedIn : <a href="https://www.linkedin.com/in/mohamed-aymen-mirouh/">linkedin.com/in/mohamed-aymen-mirouh</a></li>
-      <li>GitHub : <a href="https://github.com/mohamedaymen-m">github.com/mohamedaymen-m</a></li>
+      <li><span data-en="Email:">Email :</span> <a href="mailto:aymen.mirouh@gmail.com">aymen.mirouh@gmail.com</a></li>
+      <li><span data-en="LinkedIn:">LinkedIn :</span> <a href="https://www.linkedin.com/in/mohamed-aymen-mirouh/">linkedin.com/in/mohamed-aymen-mirouh</a></li>
+      <li><span data-en="GitHub:">GitHub :</span> <a href="https://github.com/mohamedaymen-m">github.com/mohamedaymen-m</a></li>
     </ul>
   </section>
 
@@ -199,6 +200,7 @@
 
 <script>
 (function () {
+  var lang = 'fr';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var root = document.documentElement;
 
@@ -225,7 +227,7 @@
 
   /* Compteurs */
   function fmt(v, d) {
-    return v.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
+    return v.toLocaleString(lang === 'en' ? 'en-US' : 'fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
   }
   function animate(el) {
     var to = parseFloat(el.dataset.to), d = parseInt(el.dataset.dec || '0', 10);
@@ -246,6 +248,48 @@
     });
   }, { threshold: 0.4 });
   document.querySelectorAll('.count').forEach(function (el) { cio.observe(el); });
+
+
+  /* Langue */
+  var TITLE = {
+    fr: document.title,
+    en: 'Mohamed Aymen Mirouh | Data Scientist / Machine Learning Engineer Intern'
+  };
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var DESC = {
+    fr: metaDesc.getAttribute('content'),
+    en: 'Final-year CESI engineering student looking for a 6-month final-year internship starting February 2027 in Data Science / Machine Learning.'
+  };
+  var CV = { fr: 'CV_Mohamed_Aymen_MIROUH.pdf', en: 'CV_Mohamed_Aymen_MIROUH_EN.pdf' };
+  var tr = document.querySelectorAll('[data-en]');
+  tr.forEach(function (el) { el.setAttribute('data-fr', el.innerHTML); });
+
+  function setLang(l, save) {
+    lang = l;
+    root.setAttribute('lang', l);
+    tr.forEach(function (el) { el.innerHTML = el.getAttribute(l === 'en' ? 'data-en' : 'data-fr'); });
+    document.title = TITLE[l];
+    metaDesc.setAttribute('content', DESC[l]);
+    document.getElementById('cv-btn').setAttribute('href', CV[l]);
+    document.getElementById('theme').setAttribute('aria-label', l === 'en' ? 'Toggle theme' : 'Changer de thème');
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false');
+    });
+    document.querySelectorAll('.count').forEach(function (c) {
+      c.textContent = fmt(parseFloat(c.dataset.to), parseInt(c.dataset.dec || '0', 10));
+    });
+    if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  }
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang'), true); });
+  });
+  (function initLang() {
+    var l = null;
+    try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    if (l !== 'fr' && l !== 'en') { try { l = localStorage.getItem('lang'); } catch (e) {} }
+    if (l !== 'fr' && l !== 'en') l = ((navigator.language || 'fr').toLowerCase().indexOf('fr') === 0) ? 'fr' : 'en';
+    if (l !== 'fr') setLang(l, false);
+  })();
 
   /* Lien actif dans le menu */
   var links = {};

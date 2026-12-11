@@ -86,6 +86,16 @@ a:hover { text-decoration: underline; }
   background: var(--accent);
   border-radius: 2px;
 }
+.lang { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; background: var(--card); }
+.lang button {
+  border: 0; background: transparent; color: var(--muted);
+  font: inherit; font-size: 0.8rem; font-weight: 600;
+  padding: 0.3rem 0.65rem; cursor: pointer; line-height: 1.2;
+}
+.lang button:hover { color: var(--text); }
+.lang button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+:root[data-theme="dark"] .lang button[aria-pressed="true"] { color: #0d121a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lang button[aria-pressed="true"] { color: #0d121a; } }
 #theme {
   display: inline-flex;
   align-items: center;
@@ -297,7 +307,9 @@ footer { margin-top: 3.5rem; padding: 1.5rem; text-align: center; color: var(--m
 .reveal.in { opacity: 1; transform: none; }
 
 @media (max-width: 600px) {
-  .top nav { gap: 0.7rem; }
+  .top { padding: 0.7rem 0.9rem; }
+  .top nav { gap: 0.5rem; }
+  .top nav a { display: none; }
   .top nav a { font-size: 0.82rem; }
   .bar-row { grid-template-columns: 6.2rem 1fr 3.2rem; font-size: 0.8rem; }
   .hero { padding-top: 3.5rem; }
