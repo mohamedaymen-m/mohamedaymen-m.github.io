@@ -38,7 +38,7 @@
   <section id="apropos">
     <h2>À propos</h2>
     <!-- À REMPLACER par ta vraie bio (2-3 phrases) -->
-    <p>Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec PyTorch, évaluation et analyse des résultats.</p>
+    <p>Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec TensorFlow/Keras, scikit-learn et XGBoost, évaluation et analyse des résultats.</p>
     <p>Je recherche un stage de fin d'études de 6 mois à partir de février 2027, en Île-de-France.</p>
     <ul class="facts">
       <li><strong>Formation</strong> CESI Nanterre, ingénieur informatique (BAC+4 en cours)</li>
@@ -65,11 +65,27 @@
     </article>
 
     <article class="card">
-      <h3>Prédiction du championnat de F1</h3>
-      <p class="tag">Projet personnel · Python, XGBoost, FastF1</p>
-      <p>Pipeline de prédiction du classement du championnat à partir des données de course FastF1, avec un modèle XGBoost.</p>
-      <!-- À COMPLÉTER : variables utilisées, méthode de validation, résultat chiffré réel -->
+      <h3>Prédiction du championnat de Formule 1</h3>
+      <p class="tag">Projet personnel · Python, XGBoost, FastF1, SHAP</p>
+      <p>Modèle XGBoost entraîné sur 3 378 résultats de course (2018-2023), validé sur 2024, puis testé sur la saison 2025. Les variables (notes ELO, fenêtres glissantes) sont construites sans fuite temporelle et vérifiées avec SHAP.</p>
+      <ul class="metrics">
+        <li><strong>1,95</strong> place d'erreur moyenne sur 2025</li>
+        <li><strong>Champion</strong> identifié sur la saison 2025</li>
+        <li><strong>2 000</strong> tirages Monte Carlo pour le titre 2026</li>
+      </ul>
       <p class="links"><a href="#">Code (bientôt)</a> · <a href="#">Démo (bientôt)</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Prédiction du risque de diabète et IA explicable</h3>
+      <p class="tag">Projet académique · Python, Keras, scikit-learn, SHAP/LIME, Flask</p>
+      <p>Comparaison de 4 modèles sur le jeu BRFSS 2015, avec un MLP 64-32-16 retenu. Les prédictions sont expliquées avec SHAP et LIME, l'équité est auditée selon le sexe, et le modèle est déployé dans une application web Flask.</p>
+      <ul class="metrics">
+        <li><strong>229 474</strong> individus, 21 variables</li>
+        <li><strong>0,82</strong> d'AUC</li>
+        <li><strong>60 %</strong> de rappel</li>
+      </ul>
+      <p class="links"><a href="#">Code (bientôt)</a></p>
     </article>
 
     <article class="card">
@@ -82,19 +98,22 @@
 
   <section id="competences">
     <h2>Compétences</h2>
-    <!-- Ne garde que ce que tu peux défendre en entretien -->
     <div class="grid">
       <div>
-        <h3>Machine learning</h3>
-        <p>PyTorch, TensorFlow / Keras, scikit-learn, XGBoost, réseaux convolutifs, évaluation (précision, rappel, F1, ROC-AUC)</p>
+        <h3>Langages</h3>
+        <p>Python, SQL, JavaScript, Dart</p>
       </div>
       <div>
-        <h3>Données</h3>
-        <p>Python, pandas, NumPy, audit et nettoyage de données, Power BI (découverte)</p>
+        <h3>Data et machine learning</h3>
+        <p>Pandas, NumPy, scikit-learn, TensorFlow/Keras, XGBoost, SHAP/LIME</p>
       </div>
       <div>
-        <h3>Outils</h3>
-        <p>Git, GitHub, Jupyter, VS Code</p>
+        <h3>Back-end, web et bases de données</h3>
+        <p>Node.js, Express, API REST, Flask, Flutter, PostgreSQL, MySQL</p>
+      </div>
+      <div>
+        <h3>Outils et plateformes</h3>
+        <p>Git, Firebase, Odoo Studio. Notions : Power BI, NLP / LLM</p>
       </div>
     </div>
   </section>
