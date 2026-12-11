@@ -16,79 +16,143 @@
   <a class="brand" href="#accueil">M. A. Mirouh</a>
   <nav>
     <a href="#apropos">À propos</a>
+    <a href="#parcours">Parcours</a>
     <a href="#projets">Projets</a>
     <a href="#competences">Compétences</a>
     <a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Changer de thème"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </nav>
 </header>
 
-<main>
+<div class="hero-wrap" id="accueil">
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
+  <div class="grid-bg"></div>
 
-  <section id="accueil" class="hero">
-    <p class="kicker">Étudiant ingénieur, CESI Nanterre</p>
-    <h1>Mohamed Aymen Mirouh</h1>
-    <p class="lead">Stagiaire Data Scientist / Machine Learning Engineer.<br>
-      Stage de fin d'études de 6 mois dès février 2027.</p>
-    <p class="actions">
+  <div class="hero">
+    <p class="kicker">Étudiant ingénieur · CESI Nanterre</p>
+    <h1>Mohamed Aymen <span>Mirouh</span></h1>
+    <p class="lead">Stagiaire Data Scientist / Machine Learning Engineer. Stage de fin d'études de 6 mois dès février 2027, en Île-de-France.</p>
+    <p>
       <a class="btn primary" href="#projets">Voir mes projets</a>
       <a class="btn" href="CV_Mohamed_Aymen_MIROUH.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
     </p>
-  </section>
+  </div>
 
-  <section id="apropos">
+  <div class="stats">
+    <div class="stat"><strong><span class="count" data-to="95.6" data-dec="1">95,6</span> %</strong><span>d'accuracy sur le test · Leyenda</span></div>
+    <div class="stat"><strong><span class="count" data-to="0.989" data-dec="3">0,989</span></strong><span>ROC-AUC · Leyenda</span></div>
+    <div class="stat"><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span>place d'erreur moyenne · F1 2025</span></div>
+    <div class="stat"><strong><span class="count" data-to="41399" data-dec="0">41 399</span></strong><span>images auditées et nettoyées</span></div>
+  </div>
+</div>
+
+<main>
+
+  <section id="apropos" class="reveal">
     <h2>À propos</h2>
-    <!-- À REMPLACER par ta vraie bio (2-3 phrases) -->
     <p>Je suis en dernière année du cycle ingénieur informatique (FISE) au CESI de Nanterre, diplôme prévu en juillet 2027, avec une spécialisation en intelligence artificielle. Je construis des projets de machine learning de bout en bout : préparation des données, modélisation avec TensorFlow/Keras, scikit-learn et XGBoost, évaluation et analyse des résultats.</p>
     <p>Je recherche un stage de fin d'études de 6 mois à partir de février 2027, en Île-de-France.</p>
     <ul class="facts">
-      <li><strong>Formation</strong> CESI Nanterre, ingénieur informatique (BAC+4 en cours)</li>
-      <li><strong>Localisation</strong> Courbevoie (92), Île-de-France</li>
-      <li><strong>Disponibilité</strong> Février – juillet 2027</li>
+      <li><strong>Formation</strong>CESI Nanterre, ingénieur informatique, majeure IA</li>
+      <li><strong>Localisation</strong>Courbevoie (92), Île-de-France</li>
+      <li><strong>Disponibilité</strong>Février – juillet 2027</li>
+    </ul>
+  </section>
+
+  <section id="parcours" class="reveal">
+    <h2>Parcours</h2>
+    <ul class="timeline">
+      <li class="edu">
+        <p class="when">sept. 2024 – juil. 2027</p>
+        <p class="what">CESI Nanterre · diplôme d'ingénieur en informatique, majeure IA</p>
+        <p class="desc">Dernière année en cours, spécialisation intelligence artificielle.</p>
+      </li>
+      <li>
+        <p class="when">oct. 2025 – janv. 2026</p>
+        <p class="what">Stagiaire ERP et intégration de données · Tekkolab</p>
+        <p class="desc">Consolidation de 3 bases clients, tableau de bord de 13 indicateurs sur 413 commandes, 3 automatisations Odoo Studio.</p>
+      </li>
+      <li>
+        <p class="when">janv. 2025 – avr. 2025</p>
+        <p class="what">Stagiaire développement mobile · Algérie Télécom</p>
+        <p class="desc">API REST Node.js/PostgreSQL, 2 applications Flutter et un tableau de bord web livrés en 10 semaines.</p>
+      </li>
+      <li>
+        <p class="when">avr. 2024 – juil. 2024</p>
+        <p class="what">Stagiaire développement web · Algérie Télécom</p>
+        <p class="desc">Application web d'automatisation des achats et importations (PHP, MySQL).</p>
+      </li>
+      <li class="edu">
+        <p class="when">sept. 2022 – juil. 2024</p>
+        <p class="what">CESI Exia · cycle préparatoire en informatique, Alger</p>
+        <p class="desc">Bases de l'informatique et du développement.</p>
+      </li>
     </ul>
   </section>
 
   <section id="projets">
     <h2>Projets</h2>
 
-    <article class="card">
+    <article class="card reveal">
       <h3>Leyenda : classification photo / non-photo</h3>
       <p class="tag">Projet CESI · client fictif TouNum · CNN, TensorFlow/Keras</p>
-      <p>Pipeline complet de classification binaire d'images : audit et nettoyage du jeu de données, découpage stratifié 70/15/15, prétraitement, puis réseau convolutif construit par itérations successives (v0 à v4) avec ablation et test de robustesse.</p>
+      <p>Pipeline complet de classification binaire d'images : audit et nettoyage du jeu de données, découpage stratifié 70/15/15, prétraitement, puis réseau convolutif construit par itérations successives, avec ablation et test de robustesse. Le modèle a ensuite été étendu à 5 catégories (F1 macro de 90,3 %).</p>
+
       <ul class="metrics">
-        <li><strong>40 209</strong> images retenues sur 41 399</li>
-        <li><strong>95,6 %</strong> d'accuracy sur le jeu de test</li>
-        <li><strong>0,989</strong> ROC-AUC (seuil 0,85)</li>
-        <li><strong>91,2 %</strong> de F1 sur la classe photo</li>
+        <li><strong><span class="count" data-to="40209" data-dec="0">40 209</span></strong>images retenues sur 41 399</li>
+        <li><strong><span class="count" data-to="90.4" data-dec="1">90,4</span> %</strong>précision (classe photo)</li>
+        <li><strong><span class="count" data-to="92.0" data-dec="1">92,0</span> %</strong>rappel (classe photo)</li>
+        <li><strong><span class="count" data-to="91.2" data-dec="1">91,2</span> %</strong>F1 (classe photo)</li>
       </ul>
-      <p class="note">Point d'attention méthodologique : les métadonnées seules permettaient déjà 97,9 % d'accuracy avec une forêt aléatoire. Je les ai donc exclues pour éviter une fuite d'information.</p>
-      <p class="links"><!-- ajoute le lien du dépôt quand il existe --><a href="#">Code (bientôt)</a></p>
+
+      <div class="chart">
+        <p class="chart-title">Progression de l'accuracy de validation, version après version</p>
+        <div class="bar-row"><span class="lab">v0 · réseau dense</span><div class="track"><div class="fill" style="--w:78.6%"></div></div><span class="val">78,6 %</span></div>
+        <div class="bar-row"><span class="lab">v1 · CNN simple</span><div class="track"><div class="fill" style="--w:89.5%"></div></div><span class="val">89,5 %</span></div>
+        <div class="bar-row"><span class="lab">v2 · CNN + BN + GAP</span><div class="track"><div class="fill" style="--w:89.8%"></div></div><span class="val">89,8 %</span></div>
+        <div class="bar-row"><span class="lab">v3 · régularisé</span><div class="track"><div class="fill" style="--w:88.2%"></div></div><span class="val">88,2 %</span></div>
+        <div class="bar-row"><span class="lab">v4b · final</span><div class="track"><div class="fill final" style="--w:92.6%"></div></div><span class="val">92,6 %</span></div>
+        <p class="foot">Seuil 0,5. v0 à v3 entraînées sur 12 000 images, v4b sur 28 145. Un écart de moins de 2 points reste dans le bruit d'entraînement. Le modèle final atteint 95,6 % sur le test avec un seuil de 0,85.</p>
+      </div>
+
+      <p class="note">Point d'attention méthodologique : les métadonnées seules permettaient déjà 97,9 % d'accuracy avec une forêt aléatoire. Je les ai donc exclues du modèle, pour éviter une fuite d'information.</p>
+      <p class="links"><a href="#">Code (bientôt)</a></p>
     </article>
 
-    <article class="card">
+    <article class="card reveal">
       <h3>Prédiction du championnat de Formule 1</h3>
       <p class="tag">Projet personnel · Python, XGBoost, FastF1, SHAP</p>
       <p>Modèle XGBoost entraîné sur 3 378 résultats de course (2018-2023), validé sur 2024, puis testé sur la saison 2025. Les variables (notes ELO, fenêtres glissantes) sont construites sans fuite temporelle et vérifiées avec SHAP.</p>
       <ul class="metrics">
-        <li><strong>1,95</strong> place d'erreur moyenne sur 2025</li>
-        <li><strong>Champion</strong> identifié sur la saison 2025</li>
-        <li><strong>2 000</strong> tirages Monte Carlo pour le titre 2026</li>
+        <li><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong>place d'erreur moyenne sur 2025</li>
+        <li><strong>Champion</strong>identifié sur la saison 2025</li>
+        <li><strong><span class="count" data-to="3378" data-dec="0">3 378</span></strong>résultats de course</li>
+        <li><strong><span class="count" data-to="2000" data-dec="0">2 000</span></strong>tirages Monte Carlo (titre 2026)</li>
       </ul>
       <p class="links"><a href="#">Code (bientôt)</a> · <a href="#">Démo (bientôt)</a></p>
     </article>
 
-    <article class="card">
+    <article class="card reveal">
       <h3>Prédiction du risque de diabète et IA explicable</h3>
       <p class="tag">Projet académique · Python, Keras, scikit-learn, SHAP/LIME, Flask</p>
-      <p>Comparaison de 4 modèles sur le jeu BRFSS 2015, avec un MLP 64-32-16 retenu. Les prédictions sont expliquées avec SHAP et LIME, l'équité est auditée selon le sexe, et le modèle est déployé dans une application web Flask.</p>
-      <ul class="metrics">
-        <li><strong>229 474</strong> individus, 21 variables</li>
-        <li><strong>0,82</strong> d'AUC</li>
-        <li><strong>60 %</strong> de rappel</li>
-      </ul>
+      <p>Comparaison de 4 modèles sur le jeu BRFSS 2015 (229 474 individus, 21 variables), avec un MLP 64-32-16 retenu. Les prédictions sont expliquées avec SHAP et LIME, l'équité est auditée selon le sexe, et le modèle est déployé dans une application web Flask.</p>
+      <div class="rings">
+        <div class="ring" style="--p:0.82">
+          <svg viewBox="0 0 110 110" aria-hidden="true"><circle class="bg" cx="55" cy="55" r="46"></circle><circle class="fg" cx="55" cy="55" r="46"></circle></svg>
+          <div class="num"><span class="count" data-to="0.82" data-dec="2">0,82</span></div>
+          <div class="cap">AUC</div>
+        </div>
+        <div class="ring" style="--p:0.6">
+          <svg viewBox="0 0 110 110" aria-hidden="true"><circle class="bg" cx="55" cy="55" r="46"></circle><circle class="fg" cx="55" cy="55" r="46"></circle></svg>
+          <div class="num"><span class="count" data-to="60" data-dec="0">60</span> %</div>
+          <div class="cap">Rappel</div>
+        </div>
+      </div>
       <p class="links"><a href="#">Code (bientôt)</a></p>
     </article>
 
-    <article class="card">
+    <article class="card reveal">
       <h3>Notificateur de téléchargements Steam</h3>
       <p class="tag">Projet personnel · Python, PowerShell, bot Telegram</p>
       <p>Bot Telegram et script PowerShell qui m'envoient une notification lorsqu'un téléchargement Steam est terminé.</p>
@@ -96,29 +160,29 @@
     </article>
   </section>
 
-  <section id="competences">
+  <section id="competences" class="reveal">
     <h2>Compétences</h2>
-    <div class="grid">
+    <div class="skills">
       <div>
         <h3>Langages</h3>
-        <p>Python, SQL, JavaScript, Dart</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">JavaScript</span><span class="chip">Dart</span></div>
       </div>
       <div>
         <h3>Data et machine learning</h3>
-        <p>Pandas, NumPy, scikit-learn, TensorFlow/Keras, XGBoost, SHAP/LIME</p>
+        <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">scikit-learn</span><span class="chip">TensorFlow/Keras</span><span class="chip">XGBoost</span><span class="chip">SHAP/LIME</span></div>
       </div>
       <div>
         <h3>Back-end, web et bases de données</h3>
-        <p>Node.js, Express, API REST, Flask, Flutter, PostgreSQL, MySQL</p>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">API REST</span><span class="chip">Flask</span><span class="chip">Flutter</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span></div>
       </div>
       <div>
         <h3>Outils et plateformes</h3>
-        <p>Git, Firebase, Odoo Studio. Notions : Power BI, NLP / LLM</p>
+        <div class="chips"><span class="chip">Git</span><span class="chip">Firebase</span><span class="chip">Odoo Studio</span><span class="chip">Power BI (notions)</span><span class="chip">NLP / LLM (notions)</span></div>
       </div>
     </div>
   </section>
 
-  <section id="contact">
+  <section id="contact" class="reveal">
     <h2>Contact</h2>
     <ul class="contact">
       <li>Email : <a href="mailto:aymen.mirouh@gmail.com">aymen.mirouh@gmail.com</a></li>
@@ -132,6 +196,71 @@
 <footer>
   <p>© 2026 Mohamed Aymen Mirouh</p>
 </footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* Thème */
+  try {
+    var saved = localStorage.getItem('theme');
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  } catch (e) {}
+  document.getElementById('theme').addEventListener('click', function () {
+    var cur = root.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  /* Apparition au scroll, barres et anneaux */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.18 });
+  document.querySelectorAll('.reveal, .chart, .ring').forEach(function (el) { io.observe(el); });
+
+  /* Compteurs */
+  function fmt(v, d) {
+    return v.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function animate(el) {
+    var to = parseFloat(el.dataset.to), d = parseInt(el.dataset.dec || '0', 10);
+    if (reduce) { el.textContent = fmt(to, d); return; }
+    var t0 = null, dur = 1300;
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(to * e, d);
+      if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(to, d);
+    }
+    requestAnimationFrame(step);
+  }
+  var cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { animate(en.target); cio.unobserve(en.target); }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('.count').forEach(function (el) { cio.observe(el); });
+
+  /* Lien actif dans le menu */
+  var links = {};
+  document.querySelectorAll('.top nav a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var sio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) {
+        Object.keys(links).forEach(function (k) { links[k].classList.remove('active'); });
+        if (links[en.target.id]) links[en.target.id].classList.add('active');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('section[id]').forEach(function (s) { sio.observe(s); });
+})();
+</script>
 
 </body>
 </html>
