@@ -51,7 +51,7 @@
   <div class="stats">
     <div class="stat"><strong><span class="count" data-to="95.6" data-dec="1">95,6</span><span data-en="%"> %</span></strong><span data-en="test accuracy · Leyenda">d'accuracy sur le test · Leyenda</span></div>
     <div class="stat"><strong><span class="count" data-to="0.989" data-dec="3">0,989</span></strong><span>ROC-AUC · Leyenda</span></div>
-    <div class="stat"><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span data-en="mean position error · F1 2025">place d'erreur moyenne · F1 2025</span></div>
+    <div class="stat"><strong><span class="count" data-to="0.9521" data-dec="4">0,9521</span></strong><span data-en="podium ROC-AUC · F1 2025">de ROC-AUC podium · F1 2025</span></div>
     <div class="stat"><strong><span class="count" data-to="41399" data-dec="0">41 399</span></strong><span data-en="images audited and cleaned">images auditées et nettoyées</span></div>
   </div>
 </div>
@@ -132,14 +132,14 @@
     <article class="card reveal">
       <h3 data-en="Formula 1 championship prediction">Prédiction du championnat de Formule 1</h3>
       <p class="tag" data-en="Personal project · Python, XGBoost, FastF1, SHAP">Projet personnel · Python, XGBoost, FastF1, SHAP</p>
-      <p data-en="XGBoost model trained on the 2018-2023 races, validated on 2024, then tested on the 2025 season, from a dataset of 3,378 race results (2018-2025). Features (ELO ratings, rolling windows) are built without temporal leakage and checked with SHAP.">Modèle XGBoost entraîné sur les courses 2018-2023, validé sur 2024, puis testé sur la saison 2025, à partir d'un jeu de 3 378 résultats de course (2018-2025). Les variables (notes ELO, fenêtres glissantes) sont construites sans fuite temporelle et vérifiées avec SHAP.</p>
+      <p data-en="XGBoost model evaluated walk-forward: to score a season, it only learns from the earlier ones. 3,455 race results (2018-2025) and 11 features (ELO ratings, in-race ranks, rolling windows), built without temporal leakage and checked with SHAP. It ranks podium chances better than the starting grid, shown over 114 races; on the title it names the same driver as the standings 18 times out of 20, and the project publishes that limit.">Modèle XGBoost évalué en marche avant : pour noter une saison, il n'apprend que sur les précédentes. 3 455 résultats de course (2018-2025) et 11 variables (notes ELO, rangs dans la course, fenêtres glissantes), construites sans fuite temporelle et vérifiées par SHAP. Il classe les chances de podium mieux que la grille de départ, démontré sur 114 courses ; sur le titre il donne le même nom que le classement 18 fois sur 20, et le projet publie cette limite.</p>
       <ul class="metrics">
-        <li><strong><span class="count" data-to="1.95" data-dec="2">1,95</span></strong><span data-en="mean position error on 2025">place d'erreur moyenne sur 2025</span></li>
-        <li><strong>Champion</strong><span data-en="identified on the 2025 season">identifié sur la saison 2025</span></li>
-        <li><strong><span class="count" data-to="3378" data-dec="0">3 378</span></strong><span data-en="race results">résultats de course</span></li>
-        <li><strong><span class="count" data-to="2000" data-dec="0">2 000</span></strong><span data-en="Monte Carlo simulations (2026 title)">tirages Monte Carlo (titre 2026)</span></li>
+        <li><strong><span class="count" data-to="0.9521" data-dec="4">0,9521</span></strong><span data-en="podium ROC-AUC on 2025">de ROC-AUC podium sur 2025</span></li>
+        <li><strong>+<span class="count" data-to="0.0251" data-dec="4">0,0251</span></strong><span data-en="AUC over the starting grid, 114 races">d'AUC sur la grille de départ, 114 courses</span></li>
+        <li><strong><span class="count" data-to="3455" data-dec="0">3 455</span></strong><span data-en="race results">résultats de course</span></li>
+        <li><strong><span class="count" data-to="5000" data-dec="0">5 000</span></strong><span data-en="draws per title forecast">tirages par prévision de titre</span></li>
       </ul>
-      <p class="links"><a href="#" data-en="Code (coming soon)">Code (bientôt)</a> · <a href="#" data-en="Demo (coming soon)">Démo (bientôt)</a></p>
+      <p class="links"><a href="https://github.com/mohamedaymen-m/f1-championship-prediction" target="_blank" rel="noopener">Code</a> · <a href="https://mohamedaymen-m.github.io/f1-championship-prediction/" target="_blank" rel="noopener" data-en="Live demo">Démo en ligne</a></p>
     </article>
 
     <article class="card reveal">
